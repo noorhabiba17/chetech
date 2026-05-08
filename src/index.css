@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --color-mb-yellow: #fdd835;
+  --color-mb-black: #111111;
+  --color-mb-gray: #333333;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-mb-black font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-shadow-yellow {
+    text-shadow: 0 0 10px rgba(253, 216, 53, 0.4);
+  }
+}
